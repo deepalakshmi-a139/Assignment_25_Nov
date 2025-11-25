@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\Mainfun\\Mainfun.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

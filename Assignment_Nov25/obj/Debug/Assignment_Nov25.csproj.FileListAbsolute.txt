@@ -1,0 +1,11 @@
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\bin\Debug\Assignment_Nov25.dll
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\bin\Debug\Assignment_Nov25.pdb
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\bin\Debug\EmployeeRecord.dll
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\bin\Debug\EmployeeRecord.pdb
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\obj\Debug\Assignment_Nov25.csproj.AssemblyReference.cache
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\obj\Debug\Assignment_Nov25.csproj.CoreCompileInputs.cache
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\obj\Debug\Assignme.CD2E017A.Up2Date
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\obj\Debug\Assignment_Nov25.dll
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\obj\Debug\Assignment_Nov25.pdb
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\bin\Debug\EmployeeDataReader.dll
+C:\Users\deepalakshmia\Desktop\Assignment_25.11.25\Assignment_Nov25\bin\Debug\EmployeeDataReader.pdb
